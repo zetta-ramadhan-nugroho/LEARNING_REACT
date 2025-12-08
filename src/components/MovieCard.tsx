@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Button } from './ui/button';
 
 type MovieCardProps = {
   movie: {
@@ -38,13 +39,13 @@ const MovieCard = ({ movie: { title, vote_average, poster_path, release_date, or
               <p className="overview">{overview}</p>
 
               <div className="actions">
-                <button className="play-btn">
+                <Button variant="secondary" className="cursor-pointer">
                   <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M8 5v14l11-7z" />
                   </svg>
                   Play
-                </button>
-                <button className="info-btn">
+                </Button>
+                <Button variant="ghost" size="icon" className="cursor-pointer text-white hover:text-black">
                   <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
                     <path
                       strokeLinecap="round"
@@ -53,7 +54,7 @@ const MovieCard = ({ movie: { title, vote_average, poster_path, release_date, or
                       d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
                     />
                   </svg>
-                </button>
+                </Button>
               </div>
             </div>
           )}
